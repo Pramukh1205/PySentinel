@@ -21,7 +21,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import TypeAlias
 
-from shared.config import BASELINE_DIR, DEFAULT_HASH_ALGORITHM
+from integrity_monitor.config import BASELINE_DIR, DEFAULT_HASH_ALGORITHM
 
 # file_path (relative to monitored root) -> hex digest
 HashBaseline: TypeAlias = dict[str, str]

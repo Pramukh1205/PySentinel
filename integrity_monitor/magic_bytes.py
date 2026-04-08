@@ -20,7 +20,7 @@ a strong indicator of social engineering or malware delivery.
 
 from pathlib import Path
 
-from shared.config import (
+from integrity_monitor.config import (
     DANGEROUS_SIGNATURES,
     MAGIC_BYTES,
     MAGIC_READ_SIZE,

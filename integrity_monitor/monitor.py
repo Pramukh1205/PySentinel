@@ -23,7 +23,7 @@ from integrity_monitor.hasher import (
     save_baseline,
 )
 from integrity_monitor.magic_bytes import MagicByteResult, scan_directory
-from shared.config import FINDING_NIST_MAP
+from integrity_monitor.config import FINDING_NIST_MAP
 
 
 @dataclass

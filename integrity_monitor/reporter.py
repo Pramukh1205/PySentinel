@@ -16,7 +16,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from integrity_monitor.monitor import ScanResult
-from shared.config import NIST_CONTROLS, REPORTS_DIR
+from integrity_monitor.config import NIST_CONTROLS, REPORTS_DIR
 
 
 def generate_report(scan: ScanResult, report_name: str | None = None) -> Path:

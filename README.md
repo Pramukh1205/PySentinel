@@ -73,8 +73,7 @@ cybersec-portfolio/
 │   ├── hasher.py          # SHA-256 hashing, baseline create/save/load/compare
 │   ├── magic_bytes.py     # Magic byte validation and spoofing detection
 │   ├── monitor.py         # Scan orchestration and finding aggregation
-│   └── reporter.py        # Structured JSON report generation
-├── shared/
+│   ├── reporter.py        # Structured JSON report generation
 │   └── config.py          # NIST mappings, magic byte signatures, constants
 ├── reports/               # Generated scan reports (JSON)
 ├── pyproject.toml
@@ -89,8 +88,8 @@ cybersec-portfolio/
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/cybersec-portfolio.git
-cd cybersec-portfolio
+git clone https://github.com/Pramukh1205/PySentinel.git
+cd PySentinel
 
 # Create virtual environment and install (uv handles Python automatically)
 uv venv --python 3.12

@@ -3,9 +3,9 @@ requires = ["setuptools>=68.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "cybersec-portfolio"
+name = "pysentinel"
 version = "1.0.0"
-description = "Modular SOC Auditing Framework — academic cybersecurity portfolio"
+description = "Forensic Data Integrity & Spoofing Detection — SHA-256 hashing with magic byte validation"
 requires-python = ">=3.10"
 license = "MIT"
 
@@ -13,4 +13,4 @@ license = "MIT"
 integrity-monitor = "integrity_monitor.__main__:main"
 
 [tool.setuptools.packages.find]
-include = ["integrity_monitor*", "shared*"]
+include = ["integrity_monitor*"]

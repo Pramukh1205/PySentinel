@@ -19,7 +19,7 @@ from pathlib import Path
 from integrity_monitor.hasher import create_baseline, save_baseline
 from integrity_monitor.monitor import monitor_loop, run_scan
 from integrity_monitor.reporter import generate_report
-from shared.config import DEFAULT_SCAN_INTERVAL_SECONDS
+from integrity_monitor.config import DEFAULT_SCAN_INTERVAL_SECONDS
 
 
 def cmd_baseline(args: argparse.Namespace) -> None:
